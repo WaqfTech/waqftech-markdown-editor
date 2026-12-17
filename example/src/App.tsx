@@ -86,7 +86,7 @@ export default function App() {
           <p>
             خاضع لشروط{' '}
             <a
-              href="https://github.com/WaqfTech/waqf-license-draft"
+              href="https://github.com/WaqfTech/Waqf-license"
               target="_blank"
               rel="noopener noreferrer"
               className="underline hover:text-emerald-700 transition-colors"
@@ -116,7 +116,7 @@ export default function App() {
           <p>
             Licensed under the{' '}
             <a
-              href="https://github.com/WaqfTech/waqf-license-draft"
+              href="https://github.com/WaqfTech/Waqf-license"
               target="_blank"
               rel="noopener noreferrer"
               className="underline hover:text-emerald-700 transition-colors"
