@@ -1,7 +1,7 @@
 # محرر وقف تك للنصوص الإسلامية | WaqfTech Islamic Text Editor
 
 [![npm version](https://img.shields.io/npm/v/@waqftech/markdown-editor.svg)](https://www.npmjs.com/package/@waqftech/markdown-editor)
-[![License: WaqfDPL-Isnad 1.0](https://badgen.net/badge/License/WaqfDPL-Isnad%201.0/F2B85C)](WaqfDPL-1.0.md)
+[![License: WaqfDPL-Khayri-Mulzim 1.0](https://badgen.net/badge/License/WaqfDPL-Khayri-Mulzim%201.0/F2B85C)](LICENSE.md)
 [![Live Demo](https://img.shields.io/badge/Demo-Live--Preview-blue.svg)](https://markdown.waqf.dev/)
 
 ---
@@ -18,10 +18,10 @@
 
 ### 📜 الوقف والترخيص
 
-هذا العمل هو **وَقْفٌ لله تعالى** لخدمة الأمة ونشر النفع العام، وهو خاضع لشروط **رُخصة وَقْف الرَّقْمِيَّة العامَّة - المستوى الأول: وَقْفٌ بالإِسْنَادِ (WaqfDPL-Isnad 1.0)**.
+هذا العمل هو وَقْفٌ لله تعالى تحت شروط رُخصة وَقْف الرَّقْمِيَّة العامَّة - الإصدار الأول: وَقْفٌ خَيْرِيٌّ مُلْزِمٌ بِالإِسْنَادِ (WaqfDPL-Khayri-Mulzim 1.0).
+للاطلاع على نص الرخصة وشرحها: https://waqftech.org/license
 
-* **يُسمح ويُرخص** استخدام هذا العمل، ونسخه، وتعديله، وتوزيعه، وإعادة ترخيصه، واستخدامه تجارياً أو خيرياً بلا قيود.
-* **الشرط الوحيد** هو الحفاظ على نسبة العمل إلى مساهمي "وقف تك" الأصليين، وإدراج نسخة من ملف الرخصة (`WaqfDPL-1.0.md`) في أي نسخ أو أعمال مشتقة.
+See [LICENSE.md](LICENSE.md) for the authoritative Arabic legal text, [LICENSE.en.md](LICENSE.en.md) for the English translation, and [WAQF-DPL.jsonc](WAQF-DPL.jsonc) for the machine-readable manifest.
 
 ---
 
@@ -193,10 +193,10 @@ Developed as part of the Waqf Tech ecosystem, this editor provides a clean, two-
 
 ### 📜 Waqf & License
 
-This software is dedicated as **Waqf (endowment) for the sake of Allah** to benefit the community and is licensed under the **Waqf Digital Public License - Level 1: Waqf by Attribution (WaqfDPL-Isnad 1.0)**. 
+This work is an endowment (waqf) dedicated to God Almighty under the terms of the Waqf Digital Public License - Version 1.0: Binding Charitable Waqf by Attribution (WaqfDPL-Khayri-Mulzim 1.0).
+Full license text and guide: https://waqftech.org/en/license
 
-* **Permission is granted** to use, copy, modify, distribute, sublicense, and even use this work in commercial environments.
-* **The sole condition** is maintaining clear attribution to the original WaqfTech contributors and including a copy of the license (`WaqfDPL-1.0.md`) in your distributions.
+See [LICENSE.md](LICENSE.md) for the authoritative Arabic legal text, [LICENSE.en.md](LICENSE.en.md) for the English translation, and [WAQF-DPL.jsonc](WAQF-DPL.jsonc) for the machine-readable manifest.
 
 ---
 
@@ -357,4 +357,4 @@ This editor stands on the shoulders of giants. We are deeply grateful to and exp
 * **`lucide-react`** (Published under the **ISC License**): Provides our lightweight vector icons for standard toolbar controls.
 * **`React`** (Published under the **MIT License**): Built natively for React 18+ components.
 
-All third-party libraries utilized are fully permissive and legally compatible with the **WaqfDPL-Isnad-1.0** license of this editor.
+All third-party libraries utilized are fully permissive and legally compatible with the **WaqfDPL-Khayri-Mulzim 1.0** license of this editor.

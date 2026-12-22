@@ -91,7 +91,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="underline hover:text-emerald-700 transition-colors"
             >
-              رخصة وقف الرقمية العامة - الإصدار الأول 1447هـ (WaqfDPL-Isnad 1.0)
+              رخصة وقف الرقمية العامة - الإصدار الأول (WaqfDPL-Khayri-Mulzim 1.0)
             </a>
           </p>
           <p>
@@ -121,7 +121,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="underline hover:text-emerald-700 transition-colors"
             >
-              Waqf Digital Public License (WaqfDPL-Isnad 1.0)
+              Waqf Digital Public License (WaqfDPL-Khayri-Mulzim 1.0)
             </a>
           </p>
           <p>
